@@ -1,0 +1,888 @@
+@media screen and (min-width: 1921px){
+    
+}
+@media screen and (max-width: 1920px){
+ 
+   
+}
+@media screen and (max-width: 1800px){
+    .about-left-img {
+        top: 13%;
+    }   
+}
+@media screen and (max-width: 1700px){
+    .hero-bg-img {
+        right: 13%;
+    }
+    .hero-img {
+        margin-left: -27px;
+    }
+    .arrivals,
+    .footer {
+        padding-top: 180px;
+    }
+    .about {
+        padding: 180px 0 163px;
+    }
+    .about-left-img {
+        top: 7%;
+        width: 150px;
+    }
+    .about-right-img {
+        width: 160px;
+    }
+    .footer-top::after {
+        right: -13.5%;
+    }
+   
+}
+@media screen and (max-width: 1600px){
+    h1, .title-h1 {
+        font-size: 74px;
+    }
+    .hero-bg-img {
+        right: 9%;
+    }
+    .hero-img {
+        margin-left: 0;
+    }
+    .pad-both,
+    .about {
+        padding: 160px 0;
+    }
+    .pad-btm{
+        padding-bottom: 160px;
+    }
+    .arrivals, .footer {
+        padding-top: 160px;
+    }
+    .about-left-img,
+    .about-right-img {
+        width: 130px;
+    }
+    .about-main {
+        gap: 60px;
+    }
+    .about-right::after {
+        width: 148px;
+        height: 140px;
+    }
+    .popular-main {
+        gap: 50px;
+    }
+    .popular-tabbing-main {
+        gap: 40px;
+    }
+    .post-btm {
+        margin-top: 50px;
+    }
+    .arrivals-slider-box,
+    .popular-tabbing-box {
+        padding: 20px;
+    }
+    .age {
+        padding: 160px 0 123px;
+    }
+    .age::after {
+        top: -3px;
+    }
+    .cta-main {
+        gap: 80px;
+    }
+    .footer-main {
+        gap: 90px;
+    }
+    .footer-top::after {
+        right: -5.5%;
+        bottom: -32%;
+        width: 145px;
+        height: 79px;
+    }
+    .footer-top::before {
+        bottom: -42%;
+        left: 26%;
+        width: 146px;
+        height: 120px;
+    }
+    .footer-btm {
+        padding: 20px 0 50px;
+    }
+ 
+}
+@media screen and (max-width: 1440px){
+    h1, .title-h1 {
+        font-size: 66px;
+    }
+    h2, .title-h2{
+        font-size: 56px;
+    }
+    h3, .title-h3 {
+        font-size: 44px;
+    }
+    .big-h4 {
+        font-size: 38px;
+    }
+    .age {
+        padding: 140px 0 123px;
+    }
+    .pad-both, .about {
+        padding: 140px 0;
+    }
+    .pad-btm{
+        padding-bottom: 140px;
+    }
+    .header-btm {
+        padding: 10px 0 15px;
+    }
+    .age-main,
+    .cta-main {
+        gap: 60px;
+    }
+    .arrivals, .footer {
+        padding-top: 140px;
+    }
+    .arrivals-main {
+        gap: 50px;
+    }
+    .slider-cmn-btn {
+        padding: 20px;
+        width: 60px;
+        height: 60px;
+    }
+    .about-left-img {
+        top: 5%;
+    }
+    .about-right::after {
+        top: -20%;
+        width: 130px;
+        height: 130px;
+    }
+    .about-left::before {
+        width: 70px;
+        height: 60px;
+    }
+    .cta-right::after {
+        width: 130px;
+        height: 130px;
+        top: -60%;
+    }
+    .toys-box:first-child {
+        gap: 50px;
+        padding: 0 0 0 40px;
+    }
+    .toys-box {
+        padding: 49px 0 0 40px;
+    }
+    .footer-top::after {
+        right: -2.5%;
+        width: 125px;
+        height: 69px;
+    }
+    .footer-top::before {
+        left: 25%;
+        width: 140px;
+        height: 116px;
+    }
+}
+@media screen and (max-width: 1300px){
+    h1, .title-h1 {
+        font-size: 62px;
+    }
+    h2, .title-h2 {
+        font-size: 52px;
+    }
+    h3, .title-h3 {
+        font-size: 42px;
+    }
+    .big-h4 {
+        font-size: 34px;
+    }
+    h4, .title-h4 {
+        font-size: 32px;
+    }
+    .pad-both, 
+    .about,
+    .age {
+        padding: 120px 0;
+    }
+    .pad-btm{
+        padding-bottom: 120px;
+    }
+    .arrivals, .footer {
+        padding-top: 120px;
+    }
+    .hero-left {
+        width: 55%;
+    }
+    .popular-tabbing-main {
+        gap: 30px;
+    }
+    .age-main,
+    .arrivals-main,
+    .popular-main {
+        gap: 40px;
+    }
+    .toys-box:first-child {
+        gap: 40px;
+    }
+    .about-main,
+    .cta-main {
+        gap: 50px;
+    }
+    .cta-right::after {
+        width: 110px;
+        height: 110px;
+        top: -50%;
+    }
+    .about-left-img, .about-right-img {
+        width: 120px;
+    }
+    .footer-main {
+        gap: 70px;
+    }
+    .footer-logo {
+        max-width: 220px;
+    }
+    .footer-top::before {
+        bottom: -30%;
+        width: 120px;
+        height: 100px;
+    }
+    .footer-top::after {
+        width: 110px;
+        bottom: -24%;
+    }
+}
+@media screen and (max-width: 1200px){
+    h1, .title-h1 {
+        font-size: 54px;
+    }
+    h2, .title-h2 {
+        font-size: 46px;
+    }
+    h3, .title-h3 {
+        font-size: 36px;
+    }
+    h4, .title-h4, .big-h4 {
+        font-size: 28px;
+    }
+    h5, .title-h5 {
+        font-size: 22px;
+    }
+    .small-h5{
+        font-size: 20px;
+    }
+    .pad-both, 
+    .about,
+    .age {
+        padding: 100px 0;
+    }
+    .pad-btm{
+        padding-bottom: 100px;
+    }
+    .arrivals, .footer {
+        padding-top: 100px;
+    }
+    .container{
+        padding: 0 40px;
+    }
+    .header-logo {
+        max-width: 130px;
+    }
+    .header-nav {
+        gap: 30px;
+    }
+    .hero-left {
+        gap: 30px;
+    }
+    .about-right::after {
+        width: 100px;
+        height: 100px;
+        top: -10%;
+    }
+    .about-left::before {
+        width: 60px;
+        height: 50px;
+    }
+    .about-left::after {
+        width: 25px;
+        height: 30px;
+        bottom: 60px;
+    }
+    .about-main, .cta-main {
+        gap: 40px;
+    }
+    .toys-box:first-child {
+        gap: 30px;
+    }
+    .toys-content {
+        gap: 20px;
+    }
+    .popular-tabbing-main {
+        gap: 24px;
+    }
+    .about-left-img, .about-right-img {
+        width: 100px;
+    }
+    .cta-right::after {
+        width: 100px;
+        height: 100px;
+        top: -30%;
+    }
+    .post-btm {
+        margin-top: 40px;
+    }
+    .footer-btm-main > .small-p {
+        width: 34%;
+    }
+    .footer-top::before {
+        bottom: -34%;
+        width: 110px;
+        height: 93px;
+    }
+    .footer-top::after {
+        height: 60px;
+    }
+    .footer-btm {
+        padding: 20px 0 30px;
+    }
+}
+@media screen and (max-width: 1024px){
+    h1, .title-h1 {
+        font-size: 46px;
+    }
+    h2, .title-h2 {
+        font-size: 38px;
+    }
+    h3, .title-h3 {
+        font-size: 32px;
+    }
+    h4, .title-h4, .big-h4 {
+        font-size: 26px;
+    }
+    h5, .title-h5 {
+        font-size: 20px;
+    }
+    .pad-both, 
+    .about,
+    .age {
+        padding: 80px 0;
+    }
+    .pad-btm{
+        padding-bottom: 80px;
+    }
+    .arrivals, .footer {
+        padding-top: 80px;
+    }
+    .hamburger {
+        width: 25px;
+        height: 25px;
+        cursor: pointer;
+        z-index: 1001;
+        display: block;
+    }
+    .hamburger span {
+        display: block;
+        height: 3px;
+        background: var(--black);
+        margin: 5px 0;
+        transition: all 0.4s ease;
+    }
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+    .header-nav{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--white);
+        transform: translateX(100%);
+        z-index: 1000;
+        gap: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .header-nav.active {
+        transform: translateX(0);
+    }
+    .header-menu {
+        flex: unset;
+    }
+    .hero-main {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .hero-left {
+        margin: 0;
+        width: 100%;
+        gap: 16px;
+    }
+    .hero-img{
+        width: 50%;
+    }
+    .hero::before {
+        top: -6%;
+        width: 16%;
+        height: 23%;
+    }
+    .cmn-btn {
+        padding: 10px 20px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .about-main {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .about-main,
+    .cta-main {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .about-left {
+        width: 60%;
+    }
+    .about-right,
+    .cta-right {
+        width: 100%;
+        gap: 16px;
+    }
+    .slider-cmn-btn {
+        width: 50px;
+        height: 50px;
+        padding: 16px;
+    }
+    .toys-box:first-child {
+        gap: 20px;
+        padding: 0 0 0 30px;
+    }
+    .toys-box {
+        padding: 30px 0 0 30px;
+    }
+    .toys-box:first-child .toys-img {
+        width: 51.8841%;
+        margin: -14.567% 0 0;
+    }
+    .age-main, .arrivals-main, .popular-main {
+        gap: 30px;
+    }
+    .popular-tabbing-main {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+    .arrivals-slider-img {
+        width: 80%;
+        align-self: center;
+    }
+    .arrivals-slider-box, .popular-tabbing-box {
+        padding: 15px;
+    }
+    .footer-top {
+        flex-direction: column;
+    }
+    .footer-left {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .footer-left-content {
+        width: 57%;
+    }
+    .footer-right-links {
+        width: 100%;
+        max-width: unset;
+        justify-content: space-around;
+    }
+    .footer-top::after {
+        width: 110px;
+        height: 60px;
+        bottom: -16%;
+    }
+    .footer-logo {
+        max-width: 200px;
+    }
+    .footer-top::before {
+        left: 23%;
+        bottom: -22%;
+        width: 110px;
+        height: 93px;
+    }
+}
+@media screen and (max-width: 900px){
+    h1, .title-h1 {
+        font-size: 40px;
+    }
+    h2, .title-h2 {
+        font-size: 34px;
+    }
+    h3, .title-h3{
+        font-size: 30px;
+    }
+    h4, .title-h4, .big-h4 {
+        font-size: 24px;
+    }
+    .pad-both, 
+    .about,
+    .age {
+        padding: 60px 0;
+    }
+    .pad-btm{
+        padding-bottom: 60px;
+    }
+    .arrivals, .footer {
+        padding-top: 60px;
+    }
+    .container{
+        padding: 0 30px;
+    }
+    .header-logo {
+        max-width: 110px;
+    }
+    .header-top {
+        padding: 10px 0;
+    }
+    .header-btm {
+        padding: 10px 0;
+    }
+    .header-icons-list {
+        gap: 15px;
+    }
+    .arrivals-btn{
+        gap: 15px;
+    }
+    .slider-cmn-btn {
+        width: 40px;
+        height: 40px;
+        padding: 13px;
+    }
+    .cmn-btn {
+        padding: 7px 15px;
+    }
+    .toys-box,
+    .toys-box:first-child {
+        padding: 30px;
+        grid-area: unset;
+        margin: 0;
+    }
+    .toys-main {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+    .toys-box:nth-child(2) .toys-img,
+    .toys-box:nth-child(3) .toys-img {
+        width: 30%;
+        align-self: unset;
+        margin-left: 0;
+    }
+    .toys-box {
+        justify-content: space-between;
+    }
+    .toys-box:nth-child(3) .toys-content,
+    .toys-box:nth-child(2) .toys-content {
+        margin: 0;
+        max-width: unset;
+    }
+    .toys-box:first-child .toys-img {
+        width: 40%;
+        margin: 0;
+    }
+    .toys-box:nth-child(2n),
+    .toys-box:nth-child(3n) {
+        align-items: center;
+    }
+    .popular-tabbing-btn a {
+        padding: 6px 15px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .footer-main {
+        gap: 50px;
+    }
+    .footer-top{
+        gap: 30px;
+    }
+    .footer-top::before {
+        left: 23%;
+        bottom: -17%;
+        width: 100px;
+        height: 84px;
+    }
+    .footer-top::after {
+        width: 100px;
+        height: 55px;
+        bottom: -10%;
+    }
+    .footer-btm-main > .small-p {
+        width: 35%;
+    }
+    .footer-privacy {
+        flex-direction: column;
+        gap: 0;
+    }
+    .footer-privacy .small-p:first-child {
+        padding-right: 0;
+        border-right: unset;
+    }
+    .footer-btm {
+        padding: 20px 0;
+    }
+}
+@media screen and (max-width: 767px){
+    h1, .title-h1 {
+        font-size: 36px;
+    }
+    h2, .title-h2 {
+        font-size: 30px;
+    }
+    h3, .title-h3 {
+        font-size: 26px;
+    }
+    h4, .title-h4, .big-h4 {
+        font-size: 22px;
+    }
+    .hero-title span {
+        display: flex;
+    }
+    .about-left::before {
+        width: 50px;
+        height: 40px;
+        top: 2%;
+    }
+    .about-left::after {
+        width: 20px;
+        height: 25px;
+        bottom: 50px;
+    }
+    .hero-img {
+        width: 60%;
+    }
+    .popular-top {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .popular-tabbing-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-left-img, .about-right-img {
+        width: 80px;
+    }
+    .footer-right-links {
+        gap: 0;
+        flex-wrap: wrap;
+        width: 79%;
+        align-self: flex-start;
+        justify-content: space-between;
+    }
+    .footer-main {
+        gap: 20px;
+    }
+    .footer-top::before {
+        left: 21%;
+        bottom: -5%;
+        width: 90px;
+        height: 74px;
+    }
+    .footer-top::after {
+        width: 90px;
+        height: 55px;
+        bottom: -2%;
+    }
+    .footer::before {
+        height: 50%;
+    }
+}
+@media screen and (max-width: 600px){
+    h1, .title-h1 {
+        font-size: 32px;
+    }
+    h2, .title-h2 {
+        font-size: 26px;
+    }
+    h3, .title-h3 {
+        font-size: 22px;
+    }
+    h4, .title-h4, .big-h4 {
+        font-size: 20px;
+    }
+    h5, .title-h5, .small-h5 {
+        font-size: 18px;
+    }
+    p, a {
+        font-size: 16px;
+    }
+    .container{
+        padding: 0 20px;
+    }
+    .pad-both, 
+    .about,
+    .age {
+        padding: 50px 0;
+    }
+    .pad-btm{
+        padding-bottom: 50px;
+    }
+    .arrivals, .footer {
+        padding-top: 50px;
+    }
+    .hero-img {
+        width: 70%;
+        padding-top: 70%;
+    }
+    .age-btm {
+        gap: 15px;
+    }
+    .age-btm-box{
+        flex: 1;
+    }
+    .about-left::before {
+        width: 40px;
+        height: 30px;
+        top: 4%;
+    }
+    .about-right::after {
+        width: 80px;
+        height: 80px;
+    }
+    .arrivals-btn {
+        gap: 10px;
+    }
+    .toys-box:first-child .toys-img {
+        width: 80%;
+    }
+    .toys-box {
+        flex-direction: column;
+    }
+    .toys-box:nth-child(2) .toys-img, 
+    .toys-box:nth-child(3) .toys-img {
+        width: 70%;
+    }
+    .toys-content {
+        gap: 16px;
+    }
+    .toys-content-top {
+        gap: 8px;
+    }
+    .toys-box, .toys-box:first-child {
+        padding: 20px;
+    }
+    .about-left-img {
+        top: 11%;
+    }
+    .footer-left-content {
+        width: 100%;
+    }
+    .footer-left{
+        flex-direction: column;
+        gap: 16px;
+    } 
+    .footer-logo {
+        max-width: 160px;
+    }
+    .footer-privacy {
+        flex-direction: row;
+    }
+    .footer-btm-main {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .footer-btm-main > .small-p {
+        width: 100%;
+    }
+    .footer-btm-img {
+        display: none;
+    }
+    .footer-top::before {
+        left: 17%;
+    }
+}
+@media screen and (max-width: 479px){
+    h1, .title-h1 {
+        font-size: 28px;
+    }
+    h2, .title-h2 {
+        font-size: 24px;
+    }
+    .age-btm {
+        gap: 10px;
+    }
+    .header-icons-list {
+        gap: 10px;
+    }
+    .header-logo {
+        max-width: 90px;
+    }
+    .slider-cmn-btn {
+        width: 30px;
+        height: 30px;
+        padding: 8px;
+    }
+    a.cmn-btn {
+        width: 100%;
+    }
+    .about-left,
+    .cta-left {
+        width: 100%;
+    }
+    .about-left-img, .about-right-img {
+        width: 50px;
+    }
+    .about-left-img{
+        top: 5%;
+    }
+    .age-main, .arrivals-main, .popular-main {
+        gap: 24px;
+    }
+    .arrivals-slider-box, .popular-tabbing-box {
+        gap: 16px;
+    }
+    .arrivals-slider-img {
+        width: 70%;
+    }
+    .toys-box:nth-child(2n), .toys-box:nth-child(3n) {
+        gap: 16px;
+    }
+    .popular-tabbing-main {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .cta-right::after {
+        width: 80px;
+        height: 90px;
+        top: -23%;
+        right: 0%;
+    }
+    .footer-top {
+        gap: 24px;
+    }
+    .footer-right-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .footer-top::before {
+        width: 70px;
+    }
+    .footer-top::after {
+        width: 70px;
+        height: 45px;
+    }
+    .footer-btm-main {
+        gap: 8px;
+    }
+        .footer::before {
+        height: 30%;
+    }
+}
+@media screen and (max-width: 374px){
+ 
+ 
+}
